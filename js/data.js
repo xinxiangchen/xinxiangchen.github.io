@@ -77,7 +77,7 @@ window.SITE_DATA = {
     {
       id: "embedded-project",
       badge: "UBICOMP '26",
-      route: "engineering",
+      route: "projects",
       galleryRef: "wearagent-ubicomp",
       thumb: "assets/media/wearagent/fig4a_wearable_prototype.png",
       thumbSize: { width: 1952, height: 806 },
@@ -89,7 +89,7 @@ window.SITE_DATA = {
     {
       id: "digital-human-project",
       badge: "DIGITAL HUMAN",
-      route: "engineering",
+      route: "projects",
       thumb: "assets/media/dsm/image15.png",
       thumbSize: { width: 2048, height: 1218 },
       video: "assets/media/dsm/media1.mp4",

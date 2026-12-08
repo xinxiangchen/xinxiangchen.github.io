@@ -1,14 +1,13 @@
 (function () {
   const DATA = window.SITE_DATA;
-  const PUBLIC_ROUTES = ["home", "research", "engineering", "about", "cv"];
+  const PUBLIC_ROUTES = ["home", "research", "projects", "about"];
 
   const UI = {
     nav: {
       home: "Home",
       research: "Research",
-      engineering: "Engineering",
-      about: "About",
-      cv: "CV"
+      projects: "Projects",
+      about: "About"
     },
     home: {
       interestsTitle: "Research Interests",
@@ -34,8 +33,8 @@
       copied: "BibTeX copied to clipboard"
     },
     engineering: {
-      title: "Engineering",
-      subtitle: "Custom dexterous hands, wearable RT-Thread electronics, teleoperation rigs, and multimodal systems.",
+      title: "Projects",
+      subtitle: "Custom dexterous hands, wearable RT-Thread electronics, teleoperation rigs, and interactive systems.",
       all: "All",
       embedded: "Embedded & Edge AI",
       hardware: "Custom Hardware",
@@ -95,7 +94,7 @@
 
   function getActiveRoutes() {
     if (localModule && state.showLocalDrafts) {
-      return ["home", "research", "engineering", ...localModule.routes, "about", "cv"];
+      return ["home", "research", "projects", ...localModule.routes, "about"];
     }
     return PUBLIC_ROUTES;
   }
@@ -141,7 +140,7 @@
       ${localBtnHtml}
       <a href="mailto:${DATA.profile.email}">Email</a>
       <a href="${DATA.profile.github}" target="_blank" rel="noopener">GitHub</a>
-      <a href="#cv">CV</a>
+      <a href="${DATA.profile.cvPdfPath}" download="Yirui_Yuan_CV.pdf">CV</a>
     `;
 
     const toggleBtn = document.getElementById("local-drafts-toggle");
@@ -297,7 +296,7 @@
               <span class="sep">/</span>
               <a href="${p.github}" target="_blank" rel="noopener">GitHub</a>
               <span class="sep">/</span>
-              <a href="#cv">${u.cvLink}</a>
+              <a href="${p.cvPdfPath}" download="Yirui_Yuan_CV.pdf">${u.cvLink}</a>
             </div>
           </div>
           <img class="hero-avatar" src="${p.avatar}" alt="${p.name}" />
@@ -722,9 +721,8 @@
     const views = {
       home: renderHome,
       research: renderResearch,
-      engineering: renderEngineering,
-      about: renderAbout,
-      cv: renderCV
+      projects: renderEngineering,
+      about: renderAbout
     };
     if (localModule && localModule.views[state.route] && state.showLocalDrafts) {
       appEl.innerHTML = localModule.views[state.route]({ lang: "en", t, openModal, rerender: render });
@@ -911,7 +909,8 @@
   }
 
   function syncRouteFromHash() {
-    const raw = (location.hash || "#home").replace(/^#/, "").toLowerCase();
+    let raw = (location.hash || "#home").replace(/^#/, "").toLowerCase();
+    if (raw === "engineering") raw = "projects";
     if (localModule && localModule.routes.includes(raw)) {
       state.showLocalDrafts = true;
       localStorage.setItem("show_local_drafts", "1");
