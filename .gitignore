@@ -1,0 +1,8 @@
+# Local-only private sections (Notes & Archive) — never committed or pushed to GitHub
+js/local-private.js
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
