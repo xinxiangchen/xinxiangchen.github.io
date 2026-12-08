@@ -239,7 +239,8 @@ window.SITE_DATA = {
       ],
       images: [
         { src: "assets/media/robotwin/single_arm_test_setup.png", caption: "SO-101 Real-Robot Manipulation Test Setup" },
-        { src: "assets/media/robotwin/dual_arm_hardware_preview.jpg", caption: "Dual-Arm Hardware Trajectory Validation Still" }
+        { src: "assets/media/robotwin/dual_arm_hardware_preview.jpg", caption: "Dual-Arm Hardware Trajectory Validation Still" },
+        { src: "assets/media/robotwin/wuji_glove_hardware.jpg", caption: "Wuji Dexterous Teleoperation Data Glove" }
       ],
       videos: [
         { label: "Dual-Arm Trajectory Demo", src: "assets/media/robotwin/dual_arm_hardware_demo.mp4" }
