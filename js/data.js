@@ -28,7 +28,7 @@ window.SITE_DATA = {
       },
       {
         title: "Visual World Models & Physical Inference",
-        desc: "Inferring latent physical conditions (mass, friction, damping) in closed form from a world model's own Jacobian (JaCA) for sample-efficient planning."
+        desc: "Inferring latent physical conditions (mass, friction, damping) in visual world models for sample-efficient planning."
       }
     ],
     researchExperience: [
@@ -61,18 +61,6 @@ window.SITE_DATA = {
       summary: "Analyzing embodied tasks and existing hands shows that most designs spend 50–60% of their actuators on the three most redundant ulnar digits. Replicating functional division rather than anatomy — placing DoFs where independent motion is needed and contact surface where support is needed — HASP (4+4+3) keeps the thumb and index independent while merging the ulnar digits with part of the palm into a 3-DoF actively posed support plate, optimized by task-guided search while preserving direct human motion driving.",
       tags: ["HASP Hand", "4+4+3", "Supported Dexterity", "Co-Design"],
       role: "2026.10 – 2026.12 · Co-First Author (1st) · Under Review"
-    },
-    {
-      id: "cvpr-paper",
-      badge: "CVPR '27",
-      route: "research",
-      thumb: "assets/media/jaca/jaca_overview.png",
-      thumbSize: { width: 1792, height: 708 },
-      thumbFit: "contain",
-      title: "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
-      summary: "Shows that a trained latent world model lacks environment conditions rather than physical laws. JaCA turns prediction residuals into linear constraints via the frozen predictor's own Jacobian for closed-form Gaussian inference — lifting mean planning success from 48.4% (unadapted LeWM) to 58.2% / 60.5% with 2 / 4 interactions (+9.8 / +12.1 pts over LeWM, and +7.9 / +9.6 pts over PhysiCalWorld).",
-      tags: ["JaCA", "Visual World Models", "Closed-Form Inference"],
-      role: "2026.09 – 2026.11 · Co-First Author (2nd) · Under Review"
     },
     {
       id: "embedded-project",
@@ -126,31 +114,6 @@ window.SITE_DATA = {
   title  = {Hold with a Plate, Act with Two Digits: An Asymmetric Hand for Supported Dexterity},
   author = {Yuan, Yirui and Zhang, Chenxu and Liang, Wolin and Jin, Zhanpeng and Gao, Yang},
   note   = {Submitted to Robotics: Science and Systems (RSS)},
-  year   = {2027}
-}`
-    },
-    {
-      id: "cvpr-paper",
-      category: "paper",
-      badge: "CVPR '27",
-      venue: "2026.09 – 2026.11 · IEEE/CVF CVPR 2027 (Under Review)",
-      title: "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
-      authors: "Chenxu Zhang*, Yirui Yuan*, Chenyang Zheng*, Wolin Liang, Chen Li†, Zhanpeng Jin†, Yang Gao† (* Equal Contribution, † Corresponding Authors)",
-      desc: "Demonstrates that when deployed in environments with unseen mass, friction, or damping, a trained latent world model lacks environment conditions rather than physical laws: adjusting only the condition of a frozen predictor matches retraining. JaCA (Jacobian Context Aggregation) turns each prediction residual into a linear constraint via the predictor's own Jacobian and aggregates them into an order-invariant, closed-form Gaussian belief without a separate context encoder or physical labels. Across Reacher, Two-Puck, PushT, and PointMaze, JaCA lifts mean planning success from 48.4% (unadapted LeWM) to 58.2% (K=2) and 60.5% (K=4) — outperforming LeWM by +9.8 / +12.1 pts and PhysiCalWorld by +7.9 / +9.6 pts — while recovering 96.6% of known-physics prediction gain on Reacher.",
-      videoLabel: "JaCA Overview, Physical Inference & Rollouts",
-      thumb: "assets/media/jaca/jaca_overview.png",
-      thumbFit: "contain",
-      gallery: [
-        { src: "assets/media/jaca/jaca_overview.png", caption: "Fig. 3 — Overview of JaCA: Closed-Form Inference with the Model's Own Jacobian" },
-        { src: "assets/media/jaca/jaca_teaser.png", caption: "Fig. 1 — Adaptation as Order-Free Physical Belief Inference" },
-        { src: "assets/media/jaca/jaca_rollout.png", caption: "Fig. 7 — Two-Puck Qualitative Rollouts & Same-Action Predictions (K=8)" }
-      ],
-      statusNote: "Manuscript under double-blind review · Code & preprint upon decision",
-      links: {},
-      bibtex: `@unpublished{zhang2027jaca,
-  title  = {The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian},
-  author = {Zhang, Chenxu and Yuan, Yirui and Zheng, Chenyang and Liang, Wolin and Li, Chen and Jin, Zhanpeng and Gao, Yang},
-  note   = {Submitted to IEEE/CVF CVPR},
   year   = {2027}
 }`
     },
@@ -358,12 +321,6 @@ window.SITE_DATA = {
         date: "2026.10 – 2026.12"
       },
       {
-        title: "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
-        subtitle: "Chenxu Zhang*, Yirui Yuan*, Chenyang Zheng*, Wolin Liang, Chen Li†, Zhanpeng Jin†, Yang Gao† (* Equal Contribution, † Corresponding Authors). Submitted to IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2027, Under Review).",
-        tldr: "Turns latent world-model residuals into linear constraints via the frozen predictor's own Jacobian for closed-form physics inference, lifting mean planning success to 58.2% / 60.5% (+9.8 / +12.1 pts over LeWM).",
-        date: "2026.09 – 2026.11"
-      },
-      {
         title: "ForeDex: Calibration-Free Dexterous Teleoperation from Forearm sEMG for Unseen Operators",
         subtitle: "Zhoutong Liu, Wolin Liang, Yingjing Xiao, Yirui Yuan, Liang Wang, Xiaohai Li, Yue Zhou, Yuhan Xi, Chenxu Zhang, Zhanpeng Jin, Yang Gao† († Corresponding Author). Submitted to IEEE International Conference on Robotics and Automation (ICRA 2027, Under Review).",
         tldr: "Glove-free 8-channel forearm sEMG teleoperation with PULSE pretraining and causal skeleton decoding for calibration-free unseen-operator control (2,200 physical trials; 67.5% pinch / 65.2% power grasp on unseen users).",
@@ -431,12 +388,6 @@ window.SITE_DATA = {
         subtitle: "Yirui Yuan*, Chenxu Zhang*, Wolin Liang, Zhanpeng Jin, Yang Gao（* 共同一作）. 投稿 Robotics: Science and Systems (RSS 2027, 在审).",
         tldr: "提出 4+4+3 非对称 11 驱动灵巧手 HASP，以 3 驱动主动宽支撑板替代冗余尺侧三指，在持–动遥操作中取得 7/10 成功率（对比 3/10 与 1/10）。",
         date: "2026.10 – 2026.12"
-      },
-      {
-        title: "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
-        subtitle: "Chenxu Zhang*, Yirui Yuan*, Chenyang Zheng*, Wolin Liang, Chen Li†, Zhanpeng Jin†, Yang Gao†（* 共同一作，† 通讯作者）. 投稿 IEEE/CVF CVPR 2027（在审）.",
-        tldr: "利用冻结世界模型自身的雅可比矩阵将预测残差转化为线性约束实现闭式物理推断，将平均规划成功率提升至 58.2% / 60.5%（较 LeWM 提升 +9.8 / +12.1 个百分点）。",
-        date: "2026.09 – 2026.11"
       },
       {
         title: "ForeDex: Calibration-Free Dexterous Teleoperation from Forearm sEMG for Unseen Operators",
