@@ -623,6 +623,7 @@
                   <span class="br-entry-date">${pub.date}</span>
                 </div>
                 <p class="br-entry-sub">${formatAuthors(pub.subtitle)}</p>
+                ${pub.tldr ? `<ul class="br-bullets"><li><strong>TL;DR:</strong> ${pub.tldr}</li></ul>` : ""}
               </div>
             `).join("")}
           </div>
@@ -722,7 +723,8 @@
       home: renderHome,
       research: renderResearch,
       projects: renderEngineering,
-      about: renderAbout
+      about: renderAbout,
+      cv: renderCV
     };
     if (localModule && localModule.views[state.route] && state.showLocalDrafts) {
       appEl.innerHTML = localModule.views[state.route]({ lang: "en", t, openModal, rerender: render });
@@ -915,7 +917,7 @@
       state.showLocalDrafts = true;
       localStorage.setItem("show_local_drafts", "1");
     }
-    const allowed = getActiveRoutes();
+    const allowed = [...getActiveRoutes(), "cv"];
     state.route = allowed.includes(raw) ? raw : "home";
     mobileNav.hidden = true;
     menuBtn.setAttribute("aria-expanded", "false");

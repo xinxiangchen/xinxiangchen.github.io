@@ -353,21 +353,25 @@ window.SITE_DATA = {
       {
         title: "Hold with a Plate, Act with Two Digits: An Asymmetric Hand for Supported Dexterity",
         subtitle: "Yirui Yuan*, Chenxu Zhang*, Wolin Liang, Zhanpeng Jin, Yang Gao (* Equal Contribution). Submitted to Robotics: Science and Systems (RSS 2027, Under Review).",
+        tldr: "Co-designed an 11-actuator (4+4+3) asymmetric hand replacing the three redundant ulnar digits with an actively posed support plate, achieving 7/10 teleoperated hold-and-pull trials (vs. 3/10 and 1/10).",
         date: "2026.10 – 2026.12"
       },
       {
         title: "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
         subtitle: "Chenxu Zhang*, Yirui Yuan*, Chenyang Zheng*, Wolin Liang, Chen Li†, Zhanpeng Jin†, Yang Gao† (* Equal Contribution, † Corresponding Authors). Submitted to IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2027, Under Review).",
+        tldr: "Turns latent world-model residuals into linear constraints via the frozen predictor's own Jacobian for closed-form physics inference, lifting mean planning success to 58.2% / 60.5% (+9.8 / +12.1 pts over LeWM).",
         date: "2026.09 – 2026.11"
       },
       {
         title: "ForeDex: Calibration-Free Dexterous Teleoperation from Forearm sEMG for Unseen Operators",
         subtitle: "Zhoutong Liu, Wolin Liang, Yingjing Xiao, Yirui Yuan, Liang Wang, Xiaohai Li, Yue Zhou, Yuhan Xi, Chenxu Zhang, Zhanpeng Jin, Yang Gao† († Corresponding Author). Submitted to IEEE International Conference on Robotics and Automation (ICRA 2027, Under Review).",
+        tldr: "Glove-free 8-channel forearm sEMG teleoperation with PULSE pretraining and causal skeleton decoding for calibration-free unseen-operator control (2,200 physical trials; 67.5% pinch / 65.2% power grasp on unseen users).",
         date: "2026.07 – 2026.09"
       },
       {
         title: "From Scene Understanding to Spatial Intention: A Personal Wearable Agent for Non-Visual Guidance",
         subtitle: "Yirui Yuan*, Chenghang Li*, Shurui Zhang*, Yang Gao (* Equal Contribution, Co-First 1st). WearAgent 2026 Workshop @ ACM UbiComp Companion '26 (wearagent.github.io).",
+        tldr: "Introduces Actionable Spatial Intention to bridge open-world VLM and stereo grounding on RK3588 with low-latency wearable guidance across smart glasses and an RT-Thread haptic wristband.",
         date: "2026.04 – 2026.07"
       }
     ],
@@ -424,21 +428,25 @@ window.SITE_DATA = {
       {
         title: "Hold with a Plate, Act with Two Digits: An Asymmetric Hand for Supported Dexterity",
         subtitle: "Yirui Yuan*, Chenxu Zhang*, Wolin Liang, Zhanpeng Jin, Yang Gao（* 共同一作）. 投稿 Robotics: Science and Systems (RSS 2027, 在审).",
+        tldr: "提出 4+4+3 非对称 11 驱动灵巧手 HASP，以 3 驱动主动宽支撑板替代冗余尺侧三指，在持–动遥操作中取得 7/10 成功率（对比 3/10 与 1/10）。",
         date: "2026.10 – 2026.12"
       },
       {
         title: "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
         subtitle: "Chenxu Zhang*, Yirui Yuan*, Chenyang Zheng*, Wolin Liang, Chen Li†, Zhanpeng Jin†, Yang Gao†（* 共同一作，† 通讯作者）. 投稿 IEEE/CVF CVPR 2027（在审）.",
+        tldr: "利用冻结世界模型自身的雅可比矩阵将预测残差转化为线性约束实现闭式物理推断，将平均规划成功率提升至 58.2% / 60.5%（较 LeWM 提升 +9.8 / +12.1 个百分点）。",
         date: "2026.09 – 2026.11"
       },
       {
         title: "ForeDex: Calibration-Free Dexterous Teleoperation from Forearm sEMG for Unseen Operators",
         subtitle: "Zhoutong Liu, Wolin Liang, Yingjing Xiao, Yirui Yuan, Liang Wang, Xiaohai Li, Yue Zhou, Yuhan Xi, Chenxu Zhang, Zhanpeng Jin, Yang Gao†（† 通讯作者）. 投稿 IEEE ICRA 2027（在审）.",
+        tldr: "基于 8 通道前臂肌电与 PULSE 自监督预训练实现免手套、免现场标定的灵巧手遥操作，在 2,200 次真机实验中实现未见用户 67.5% 捏取与 65.2% 抓握成功率。",
         date: "2026.07 – 2026.09"
       },
       {
         title: "From Scene Understanding to Spatial Intention: A Personal Wearable Agent for Non-Visual Guidance",
         subtitle: "Yirui Yuan*, Chenghang Li*, Shurui Zhang*, Yang Gao（* 共同一作，排第一）. 已录用，WearAgent 2026 Workshop @ ACM UbiComp Companion '26 (wearagent.github.io).",
+        tldr: "提出可执行空间意图（ASI）运行时接口，将 RK3588 端侧 VLM 与双目深度感知转化为智能眼镜与 RT-Thread 触觉手环的低延迟行动引导。",
         date: "2026.04 – 2026.07"
       }
     ],
