@@ -12,7 +12,7 @@ window.SITE_DATA = {
     location: "Guangzhou, China",
     email: "thefinaldance1984@gmail.com",
     github: "https://github.com/xinxiangchen",
-    scholar: "https://scholar.google.com/",
+    scholar: "https://scholar.google.com/citations?user=tiz6QhsAAAAJ",
     cvPdfPath: "assets/CV_English.pdf",
     cvPdfPathZh: "assets/CV_Chinese.pdf",
     cvPhoto: "assets/cv_photo.jpg",

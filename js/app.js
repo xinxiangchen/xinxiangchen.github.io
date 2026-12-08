@@ -140,6 +140,7 @@
       ${localBtnHtml}
       <a href="mailto:${DATA.profile.email}">Email</a>
       <a href="${DATA.profile.github}" target="_blank" rel="noopener">GitHub</a>
+      <a href="${DATA.profile.scholar}" target="_blank" rel="noopener">Google Scholar</a>
       <a href="${DATA.profile.cvPdfPath}" download="Yirui_Yuan_CV.pdf">CV</a>
     `;
 
@@ -295,6 +296,8 @@
               <a href="mailto:${p.email}">Email</a>
               <span class="sep">/</span>
               <a href="${p.github}" target="_blank" rel="noopener">GitHub</a>
+              <span class="sep">/</span>
+              <a href="${p.scholar}" target="_blank" rel="noopener">Google Scholar</a>
               <span class="sep">/</span>
               <a href="${p.cvPdfPath}" download="Yirui_Yuan_CV.pdf">${u.cvLink}</a>
             </div>
@@ -531,7 +534,8 @@
           <h2>${u.contact}</h2>
           <p style="margin:0;color:var(--text-secondary);">
             Email: <a href="mailto:${p.email}">${p.email}</a><br/>
-            GitHub: <a href="${p.github}" target="_blank" rel="noopener">${p.github}</a>
+            GitHub: <a href="${p.github}" target="_blank" rel="noopener">${p.github}</a><br/>
+            Google Scholar: <a href="${p.scholar}" target="_blank" rel="noopener">scholar.google.com/citations?user=tiz6QhsAAAAJ</a>
           </p>
         </section>
       </div>
