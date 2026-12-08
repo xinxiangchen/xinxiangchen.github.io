@@ -119,7 +119,7 @@
   function applyChrome() {
     document.documentElement.lang = "en";
     document.title = `${DATA.profile.name} — ${getNavLabel(state.route)}`;
-    document.getElementById("brand-name").textContent = DATA.profile.name;
+    document.getElementById("brand-name").textContent = "Welcome!";
 
     const routes = getActiveRoutes();
     navEl.innerHTML = routes.map((r) => `
