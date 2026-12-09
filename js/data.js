@@ -324,7 +324,7 @@ window.SITE_DATA = {
       {
         title: "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
         subtitle: "Chenxu Zhang*, Yirui Yuan*, Chenyang Zheng*, Wolin Liang, Chen Li†, Zhanpeng Jin†, Yang Gao† (* Equal Contribution, † Corresponding Authors). Submitted to IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2027, Under Review).",
-        tldr: "Turns latent world-model residuals into linear constraints via the frozen predictor's own Jacobian for closed-form physics inference, lifting mean planning success to 58.2% / 60.5% (+9.8 / +12.1 pts over LeWM).",
+        tldr: "Turns latent world-model residuals into linear constraints via the frozen predictor's own Jacobian for closed-form physics inference, lifting mean planning success to 58.2% / 60.5% at 2 / 4 interactions (+9.8 / +12.1 pts over LeWM; +7.9 / +9.6 pts over PhysiCalWorld).",
         date: "2026.09 – 2026.11"
       },
       {
@@ -399,7 +399,7 @@ window.SITE_DATA = {
       {
         title: "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
         subtitle: "Chenxu Zhang*, Yirui Yuan*, Chenyang Zheng*, Wolin Liang, Chen Li†, Zhanpeng Jin†, Yang Gao†（* 共同一作，† 通讯作者）. 投稿 IEEE/CVF CVPR 2027（在审）.",
-        tldr: "利用冻结世界模型自身的雅可比矩阵将预测残差转化为线性约束实现闭式物理推断，将平均规划成功率提升至 58.2% / 60.5%（较 LeWM 提升 +9.8 / +12.1 个百分点）。",
+        tldr: "利用冻结世界模型自身的雅可比矩阵将预测残差转化为线性约束实现闭式物理推断，仅需 2 / 4 次交互即将平均规划成功率提升至 58.2% / 60.5%（较 LeWM 提升 +9.8 / +12.1 个百分点，较 PhysiCalWorld 提升 +7.9 / +9.6 个百分点）。",
         date: "2026.09 – 2026.11"
       },
       {
