@@ -11,6 +11,7 @@ window.SITE_DATA = {
     affiliation: "South China University of Technology",
     location: "Guangzhou, China",
     email: "thefinaldance1984@gmail.com",
+    website: "https://xinxiangchen.github.io",
     github: "https://github.com/xinxiangchen",
     scholar: "https://scholar.google.com/citations?user=tiz6QhsAAAAJ",
     cvPdfPath: "assets/CV_English.pdf",
