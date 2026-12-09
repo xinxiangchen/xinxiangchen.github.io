@@ -1,6 +1,7 @@
 # Local-only private sections (Notes & Archive) — never committed or pushed to GitHub
 js/local-private.js
 _private_drafts/
+final/
 
 # OS & editor files
 .DS_Store
