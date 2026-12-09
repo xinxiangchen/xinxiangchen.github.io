@@ -141,7 +141,8 @@
       <a href="mailto:${DATA.profile.email}">Email</a>
       <a href="${DATA.profile.github}" target="_blank" rel="noopener">GitHub</a>
       <a href="${DATA.profile.scholar}" target="_blank" rel="noopener">Google Scholar</a>
-      <a href="${DATA.profile.cvPdfPath}" download="Yirui_Yuan_CV.pdf">CV</a>
+      <a href="${DATA.profile.cvPdfPath}" download="Yirui_Yuan_CV_EN.pdf">CV (EN)</a>
+      <a href="${DATA.profile.cvPdfPathZh}" download="Yirui_Yuan_CV_CN.pdf">CV (CN)</a>
     `;
 
     const toggleBtn = document.getElementById("local-drafts-toggle");
@@ -299,7 +300,9 @@
               <span class="sep">/</span>
               <a href="${p.scholar}" target="_blank" rel="noopener">Google Scholar</a>
               <span class="sep">/</span>
-              <a href="${p.cvPdfPath}" download="Yirui_Yuan_CV.pdf">${u.cvLink}</a>
+              <a href="${p.cvPdfPath}" download="Yirui_Yuan_CV_EN.pdf">CV (EN)</a>
+              <span class="sep">/</span>
+              <a href="${p.cvPdfPathZh}" download="Yirui_Yuan_CV_CN.pdf">CV (CN)</a>
             </div>
           </div>
           <img class="hero-avatar" src="${p.avatar}" alt="${p.name}" />
