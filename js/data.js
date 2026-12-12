@@ -24,12 +24,12 @@ window.SITE_DATA = {
     ],
     interests: [
       {
-        title: "Dexterous Manipulation & VLA",
-        desc: "Task-driven asymmetric hand co-design (HASP, 4+4+3), glove/VR teleoperation, and VLA policy learning (ACT, XVLA, SmolVLA, Pi0.5)."
+        title: "Dexterous Manipulation & Embodied Co-Design",
+        desc: "Co-designing robot morphology, human-to-robot interfaces, and generalist policies to unlock contact-rich, dexterous skills in the physical world."
       },
       {
-        title: "Visual World Models & Physical Inference",
-        desc: "Inferring latent physical conditions (mass, friction, damping) in visual world models for sample-efficient planning."
+        title: "World Models & Physical Intelligence",
+        desc: "Building structured internal models of physical dynamics so embodied agents can reason about the world and adapt efficiently from sparse interaction."
       }
     ],
     researchExperience: [
